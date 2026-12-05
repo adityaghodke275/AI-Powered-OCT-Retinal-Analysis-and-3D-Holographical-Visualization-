@@ -1,0 +1,28 @@
+dataset:
+  name: OCT2017
+
+  root: "C:/Users/adity/projects/Final year Project/Dataset/OCT2017"
+
+  train_dir: "train"
+  val_dir: "val"
+  test_dir: "test"
+
+  classes:
+    - CNV
+    - DME
+    - DRUSEN
+    - NORMAL
+
+  image:
+    color_mode: grayscale
+    channels: 1
+    target_height: 496
+    target_width: 512
+
+  validation:
+    original_samples_per_class: 8
+    create_stratified_split: true
+
+  preprocessing:
+    resize: true
+    normalize: true
